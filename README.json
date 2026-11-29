@@ -218,7 +218,7 @@
                     "open_issues": 2,
                     "owner": "chengzhongxue",
                     "repo": "halo-theme-hao",
-                    "stars": 839,
+                    "stars": 838,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:35:24.646Z"
@@ -4442,7 +4442,7 @@
                 "open_issues": 19,
                 "owner": "LetTTGACO",
                 "repo": "elog",
-                "stars": 1876,
+                "stars": 1875,
                 "topics": [
                   "blog",
                   "confluence",
@@ -4658,7 +4658,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:55:00.618Z",
+    "last_updated": "2026-11-29T13:16:11.767Z",
     "original_repository_info": {
       "archived": false,
       "description": "与 Halo 相关的周边生态资源列表",
